@@ -73,8 +73,12 @@ Real output (`python extract.py samples/job1_linkedin_messy.txt`):
   "model": "openai/gpt-oss-20b"
 }
 ```
-<img width="1365" height="643" alt="jb_1" src="https://github.com/user-attachments/assets/9595633c-f320-4d87-9f4a-d8700c7227eb" />
-<img width="1365" height="644" alt="jb2" src="https://github.com/user-attachments/assets/f9b071f5-90b1-4d7d-9c6a-5efebefb3dce" />
+
+<img width="1365" height="648" alt="jb_1 1" src="https://github.com/user-attachments/assets/2e697741-c701-480d-a6c4-8eb685d39fed" />
+
+<img width="1365" height="644" alt="jb1 2" src="https://github.com/user-attachments/assets/2b68d724-5b60-4b43-b1f9-122b67eacc57" />
+
+
 
 
 
