@@ -1,0 +1,25 @@
+Promoted
+Machine Learning Engineer
+Zentrix Analytics · Hyderabad, Telangana, India (On-site)
+2 weeks ago · Over 200 applicants
+Full-time · Mid-Senior level
+Easy Apply   Save
+
+About the job
+Zentrix is hiring!! 🚀 We're looking for an ML Engineer w/ 3+ yrs exp to join our core AI team.
+
+What you'll do
+- train & deploy models (PyTorch) to prod
+- build data pipelines in Spark / Airflow
+- work with product team on LLM features
+- write clean, tested python code
+
+Must have: Python, PyTorch, SQL, Docker
+Nice: Kubernetes, AWS SageMaker, experience w/ RAG
+
+Compensation: ₹18,00,000 - ₹26,00,000 per annum
+
+Interested? send CV to careers@zentrix.ai
+
+See more
+Show all skills
