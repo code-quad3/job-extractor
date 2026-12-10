@@ -1,0 +1,30 @@
+PRIYA NAIR
+priya.nair@gmail.com | +91 91234 56789 | linkedin.com/in/priyanair | github.com/priyanair
+
+SUMMARY
+Machine learning engineer with 4 years of experience building and deploying NLP and
+recommendation models in production at scale.
+
+SKILLS
+Python, PyTorch, TensorFlow, SQL, Docker, Kubernetes, AWS, Spark, Airflow, FastAPI
+
+EXPERIENCE
+Flipkart - ML Engineer (2022 - present, 3 yrs)
+- Built a product recommendation model that increased click-through rate by 18%
+- Cut model inference latency from 120ms to 45ms using ONNX and batching
+- Led migration of 12 training pipelines to Airflow
+
+Mu Sigma - Data Scientist (2021 - 2022, 1 yr)
+- Built churn prediction model for a telecom client, saving an estimated $2M per year
+- Automated weekly reporting, saving 10 hours of analyst time per week
+
+PROJECTS
+- Resume-GPT: LLM tool that rewrites resume bullets (github.com/priyanair/resume-gpt)
+- Hindi sentiment classifier, 91% accuracy, fine-tuned IndicBERT
+- Real-time fraud detection demo with Kafka and Spark Streaming
+
+EDUCATION
+B.Tech Computer Science, NIT Calicut, 2021, CGPA 8.7
+
+CERTIFICATIONS
+AWS Certified Machine Learning - Specialty
