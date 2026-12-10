@@ -47,6 +47,11 @@ Output:
   "model": "openai/gpt-oss-20b"
 }
 ```
+<img width="1365" height="643" alt="jb_1" src="https://github.com/user-attachments/assets/9595633c-f320-4d87-9f4a-d8700c7227eb" />
+<img width="1365" height="644" alt="jb2" src="https://github.com/user-attachments/assets/f9b071f5-90b1-4d7d-9c6a-5efebefb3dce" />
+
+
+
 
 ## Setup
 
